@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "update_time": "2026-12-09 00:59:32",
+  "date": "2026-12-09",
+  "update_time": "2026-12-09 08:52:23",
   "korea": {
     "vkospi": {
       "name": "VKOSPI",
@@ -326,12 +326,8 @@
       "subtitle": "韩国综合股价指数",
       "unit": "",
       "data_source": "yfinance",
-      "current_value": 5223.94,
+      "current_value": 5291.78,
       "history": [
-        {
-          "date": "2026-06-08",
-          "value": 7484.41
-        },
         {
           "date": "2026-06-09",
           "value": 8096.93
@@ -827,6 +823,10 @@
         {
           "date": "2026-12-07",
           "value": 5223.94
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5291.78
         }
       ],
       "note": "自动抓取 125 条"
@@ -836,12 +836,8 @@
       "subtitle": "韩国创业板指数",
       "unit": "",
       "data_source": "yfinance",
-      "current_value": 707.27,
+      "current_value": 720.67,
       "history": [
-        {
-          "date": "2026-06-08",
-          "value": 911.39
-        },
         {
           "date": "2026-06-09",
           "value": 967.81
@@ -1337,6 +1333,10 @@
         {
           "date": "2026-12-07",
           "value": 707.27
+        },
+        {
+          "date": "2026-12-09",
+          "value": 720.67
         }
       ],
       "note": "自动抓取 125 条"

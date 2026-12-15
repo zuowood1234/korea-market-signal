@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
-  "update_time": "2026-12-15 07:06:06",
+  "date": "2026-12-15",
+  "update_time": "2026-12-15 19:34:28",
   "korea": {
     "signals": {
       "vkospi": {
         "status": "red",
         "label": "危险",
-        "note": "VKOSPI=77.17，过度恐慌",
-        "current_value": 77.17,
+        "note": "VKOSPI=47.39，过度恐慌",
+        "current_value": 47.39,
         "unit": "",
         "name": "VKOSPI",
         "subtitle": "韩国波动率指数"
@@ -15,8 +15,8 @@
       "liquidation": {
         "status": "green",
         "label": "安全",
-        "note": "强平30.7亿韩元，市场稳定",
-        "current_value": 30.7,
+        "note": "强平38.3亿韩元，市场稳定",
+        "current_value": 38.3,
         "unit": "亿韩元",
         "name": "强平金额",
         "subtitle": "韩国信用强平"
@@ -24,8 +24,8 @@
       "liquidation_ratio": {
         "status": "green",
         "label": "安全",
-        "note": "强平比例0.4%，杠杆风险低",
-        "current_value": 0.4,
+        "note": "强平比例0.5%，杠杆风险低",
+        "current_value": 0.5,
         "unit": "%",
         "name": "强平比例",
         "subtitle": "强平÷未收"

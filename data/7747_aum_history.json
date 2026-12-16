@@ -3946,5 +3946,19 @@
   "close_price": 28.3391,
   "daily_change_pct": -0.08,
   "cum_change_pct": 22.15
+ },
+ {
+  "date": "2026-12-15",
+  "release": "15/12/2026 19:58",
+  "link": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501215.xlsx",
+  "nav": 26.8994,
+  "nav_ccy": "HKD",
+  "units": 79500000.0,
+  "aum_usd": 272980039.54,
+  "aum_ccy": "USD",
+  "premium": 1.86,
+  "close_price": 27.3997,
+  "daily_change_pct": -3.31,
+  "cum_change_pct": 18.1
  }
 ]

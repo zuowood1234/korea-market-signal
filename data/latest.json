@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "update_time": "2026-12-25 04:04:41",
+  "date": "2026-12-25",
+  "update_time": "2026-12-25 20:28:51",
   "korea": {
     "vkospi": {
       "name": "VKOSPI",
@@ -326,7 +326,7 @@
       "subtitle": "韩国综合股价指数",
       "unit": "",
       "data_source": "yfinance",
-      "current_value": 5223.44,
+      "current_value": 5246.43,
       "history": [
         {
           "date": "2026-06-24",
@@ -827,16 +827,20 @@
         {
           "date": "2026-12-23",
           "value": 5223.44
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5246.43
         }
       ],
-      "note": "自动抓取 125 条"
+      "note": "自动抓取 126 条"
     },
     "kosdaq": {
       "name": "KOSDAQ",
       "subtitle": "韩国创业板指数",
       "unit": "",
       "data_source": "yfinance",
-      "current_value": 740.53,
+      "current_value": 737.23,
       "history": [
         {
           "date": "2026-06-24",
@@ -1337,9 +1341,13 @@
         {
           "date": "2026-12-23",
           "value": 740.53
+        },
+        {
+          "date": "2026-12-24",
+          "value": 737.23
         }
       ],
-      "note": "自动抓取 125 条"
+      "note": "自动抓取 126 条"
     },
     "margin": {
       "name": "融资余额",

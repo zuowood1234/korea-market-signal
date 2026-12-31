@@ -4086,5 +4086,33 @@
   "close_price": 13.1505,
   "daily_change_pct": 5.12,
   "cum_change_pct": 43.64
+ },
+ {
+  "date": "2026-12-30",
+  "release": "30/12/2026 20:32",
+  "link": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123001441.xlsx",
+  "nav": 12.3633,
+  "nav_ccy": "HKD",
+  "units": 1152000000.0,
+  "aum_usd": 1816225153.56,
+  "aum_ccy": "USD",
+  "premium": -1.24,
+  "close_price": 12.21,
+  "daily_change_pct": -7.15,
+  "cum_change_pct": 33.37
+ },
+ {
+  "date": "2026-12-31",
+  "release": "31/12/2026 21:38",
+  "link": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102089.xlsx",
+  "nav": 12.3633,
+  "nav_ccy": "HKD",
+  "units": 1152000000.0,
+  "aum_usd": 1816225153.56,
+  "aum_ccy": "USD",
+  "premium": -2.61,
+  "close_price": 12.0406,
+  "daily_change_pct": -1.39,
+  "cum_change_pct": 31.52
  }
 ]
